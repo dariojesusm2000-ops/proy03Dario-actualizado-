@@ -55,21 +55,25 @@
 
                 <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-t                        </a>
+                        <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" id="userMenu"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-person-circle fs-5"></i>
+                            <span>Invitado</span>
+                        </a>
                         <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0" aria-labelledby="userMenu">
                             <li>
                                 <h6 class="dropdown-header">Sesión no iniciada</h6>
                             </li>
-                            <li><a class="dropdown-item" href="#"><i
-oggle d-flex align-items-center gap-2" href="#" id="userMenu"
-                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            <i class="bi bi-person-circle fs-5"></i>
-                            <span>Invitado</span>
-                                        class="bi bi-box-arrow-in-right me-2 text-primary"></i>Iniciar Sesión</a></li>
-
-                                        
-                            <li><a class="dropdown-item" href="#"><i
-                                        class="bi bi-person-plus me-2 text-success"></i>Registrarse</a></li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-box-arrow-in-right me-2 text-primary"></i>Iniciar Sesión
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-person-plus me-2 text-success"></i>Registrarse
+                                </a>
+                            </li>
                         </ul>
                     </li>
                 </ul>

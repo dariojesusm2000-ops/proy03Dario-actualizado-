@@ -1,0 +1,23 @@
+info:
+  name: api-classifications-create
+  type: http
+
+http:
+  method: POST
+  url: http://localhost:8000/api/classifications
+  body:
+    type: json
+    data: |-
+      {
+        "name": "accesorios de cocina",
+        "color_badge":"#234567",
+        "is_active":true ,
+        "description":"accesorios de  cocina y amas de casa"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
